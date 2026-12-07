@@ -7,7 +7,7 @@ state: NSW
 region: "Hilltops, South West Slopes"
 suburb: "Young"
 postcode: "2594"
-mmm: 5
+mmm: 4
 dpa: true
 classification_checked: 2026-12-02
 vr_required: false
