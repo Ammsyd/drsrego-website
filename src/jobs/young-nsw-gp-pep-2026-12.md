@@ -1,5 +1,5 @@
 ---
-title: "GP on the RACGP Practice Experience Program, Young NSW, supervisor in place"
+title: "Already on the RACGP PEP? Continue it in Young NSW, supervisor in place"
 slug: young-nsw-gp-pep-2026-12
 type: Full-time
 specialty: General Practice
@@ -7,7 +7,7 @@ state: NSW
 region: "Hilltops, South West Slopes"
 suburb: "Young"
 postcode: "2594"
-mmm: 4
+mmm: 5
 dpa: true
 classification_checked: 2026-12-02
 vr_required: false
@@ -17,15 +17,17 @@ start: "To be agreed with the practice"
 posted: 2026-12-07
 closes: 2027-02-28
 status: open
-description: "Long-term GP role in Young, NSW, for a doctor on the RACGP Practice Experience Program. Supervisor in place. Arabic-speaking doctors welcome."
+description: "Long-term GP role in Young, NSW, for a GP on the RACGP PEP who wants to continue it there. Supervisor in place. Arabic speakers welcome."
 draft: false
 ---
 
 ## About the role
 
-An established general practice in Young, in the Hilltops region of New South Wales, is looking for a GP to join the team for the long term.
+Already on the RACGP Practice Experience Program (PEP) and thinking about a move?
 
-The role suits a doctor on the RACGP Practice Experience Program (PEP) who wants to move their placement, or a doctor approved for PEP who is looking for a first post. Moving a PEP placement needs approval from the RACGP and Ahpra, and the practice works through those approvals with the doctor it engages.
+An established general practice in Young, in the Hilltops region of New South Wales, is looking for a GP who wants to continue their PEP there and stay for the long term. Doctors newly approved for PEP and looking for a first post are welcome too.
+
+Moving your PEP placement needs approval from the RACGP and Ahpra, and the practice works through those approvals with the doctor it engages.
 
 The practice has reported the following terms, as at 2 December 2026:
 
